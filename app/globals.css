@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FDF6E3;
+  --cream-dark: #F5E6C8;
+  --forest: #2D5016;
+  --forest-light: #3A6B1E;
+  --forest-dark: #1E3A0F;
+  --wood: #8B6914;
+  --wood-light: #C4A35A;
+  --gold: #D4A843;
+  --brown-dark: #3E2723;
+  --brown-text: #4A3728;
+  --brown-light: #6D4C41;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-dark: var(--cream-dark);
+  --color-forest: var(--forest);
+  --color-forest-light: var(--forest-light);
+  --color-forest-dark: var(--forest-dark);
+  --color-wood: var(--wood);
+  --color-wood-light: var(--wood-light);
+  --color-gold: var(--gold);
+  --color-brown-dark: var(--brown-dark);
+  --color-brown-text: var(--brown-text);
+  --color-brown-light: var(--brown-light);
+  --font-serif: var(--font-lora), Georgia, serif;
+  --font-sans: var(--font-source-sans), "Source Sans 3", system-ui, sans-serif;
+}
+
+body {
+  background: var(--cream);
+  color: var(--brown-text);
+  font-family: var(--font-sans);
+}
